@@ -13,24 +13,24 @@
 /* Dark theme: follows the OS unless the visitor picks one with the toggle. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #121412;
+    --bg: #1f2421;
     --fg: #f1f3f1;
     --muted: #c4c9c5;
-    --accent: #4fd17f; /* 9.9:1 on --bg */
-    --rule: #2b2f2c;
-    --pill-border: #363b37;
-    --pill-hover: #1b201c;
+    --accent: #4fd17f; /* 8.1:1 on --bg */
+    --rule: #353c37;
+    --pill-border: #414943;
+    --pill-hover: #2a312c;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #121412;
+  --bg: #1f2421;
   --fg: #f1f3f1;
   --muted: #c4c9c5;
   --accent: #4fd17f;
-  --rule: #2b2f2c;
-  --pill-border: #363b37;
-  --pill-hover: #1b201c;
+  --rule: #353c37;
+  --pill-border: #414943;
+  --pill-hover: #2a312c;
   color-scheme: dark;
 }
 
@@ -156,29 +156,14 @@ hr {
 }
 
 .about {
-  display: grid;
-  grid-template-columns: 10rem 1fr;
-  gap: 1.5rem;
+  max-width: 40rem;
+  margin: 0 auto;
   padding: 3rem 0 4rem;
-}
-
-.about h2 {
-  margin: 0;
-  font-size: 1.125rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-  line-height: 1.65;
 }
 
 .about-body p { margin: 0 0 1.25rem; text-wrap: pretty; }
 .about-body p:first-child { font-size: 1.25rem; }
 .about-body p:last-child { margin-bottom: 0; }
-
-@media (max-width: 640px) {
-  .about { grid-template-columns: 1fr; gap: 0.75rem; }
-}
 
 footer {
   padding-top: 1.5rem;
