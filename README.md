@@ -5,7 +5,8 @@ A minimal static landing page: plain HTML, CSS and JS with no build step.
 ```
 index.html   page content
 styles.css   styles (light + dark via prefers-color-scheme)
-script.js    tiny enhancements (footer year)
+script.js    theme toggle, copy-email button, footer year
+assets/      headshot
 favicon.svg
 vercel.json  Vercel static settings
 ```

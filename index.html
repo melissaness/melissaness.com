@@ -4,30 +4,79 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Melissa Ness – Product Design Lead</title>
-  <meta name="description" content="Melissa Ness is a product design lead with 10+ years of experience in B2B SaaS.">
-  <meta property="og:title" content="Melissa Ness – Product Design Lead">
-  <meta property="og:description" content="Product design lead with 10+ years of experience in B2B SaaS.">
+  <meta name="description" content="Melissa Ness is a product design lead with 10+ years of experience in B2B SaaS. I design to make everyone's every day better.">
+  <meta property="og:title" content="Melissa Ness">
+  <meta property="og:description" content="I design to make everyone's every day better.">
   <meta property="og:url" content="https://melissaness.com/">
-  <meta name="theme-color" content="#faf8f5">
+  <meta property="og:image" content="https://melissaness.com/assets/melissa.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before paint to avoid a flash.
+    try {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
   <script src="script.js" defer></script>
 </head>
 <body>
-  <main class="wrap">
-    <p class="eyebrow">Product Design Lead</p>
-    <h1>Hi, I’m Melissa&nbsp;Ness.</h1>
-    <p class="lede">
-      I design B2B SaaS products, and I’ve been doing it for more than ten years, at
-      everything from early-stage startups to enterprise. I like the gnarly problems: broad,
-      undefined initiatives where alignment, domain depth and real-world constraints
-      matter as much as craft.
-    </p>
+  <header class="wrap topbar">
+    <a href="/" class="logo" aria-label="Melissa Ness, home">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+        <circle cx="20" cy="20" r="20" fill="currentColor"/>
+        <text x="20" y="27" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="20" font-weight="700" fill="#fff">M</text>
+      </svg>
+    </a>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+    </button>
+  </header>
 
-    <ul class="links">
-      <li><a href="mailto:melissaness@gmail.com">Email</a></li>
-      <!-- Add more links here, e.g. <li><a href="https://www.linkedin.com/in/…" rel="me">LinkedIn</a></li> -->
-    </ul>
+  <main class="wrap">
+    <section class="hero">
+      <img class="headshot" src="assets/melissa.jpg" alt="Melissa Ness" width="480" height="480">
+      <h1>Melissa Ness</h1>
+      <p class="tagline">I design to make everyone’s every day better</p>
+
+      <div class="actions">
+        <a class="pill" id="email-btn" href="mailto:hello@melissaness.com" data-email="hello@melissaness.com">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="12" height="12" rx="2"/>
+            <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+          </svg>
+          <span class="pill-label">hello@melissaness.com</span>
+        </a>
+        <a class="pill" href="https://www.linkedin.com/in/melissaness/" target="_blank" rel="me noopener">
+          <span>LinkedIn</span>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 4h6v6M20 4l-9 9"/>
+            <path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>
+          </svg>
+        </a>
+      </div>
+      <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <hr>
+
+    <section class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <div class="about-body">
+        <p>I’m a product design lead with more than 10 years of experience in B2B SaaS, at companies ranging from early-stage startups to enterprise.</p>
+        <p>I bring a strategic, pragmatic, and collaborative approach to design and research, keeping empathy for users at the forefront of design decisions. I like to take on the gnarly problems like broad, undefined initiatives or projects where the challenge is as much about organizational alignment, deep domain understanding, and real-world constraints as it is about craft.</p>
+        <p>I’m always looking for opportunities to raise our collective bar, within the design team and beyond it.</p>
+      </div>
+    </section>
   </main>
 
   <footer class="wrap">
