@@ -7,6 +7,7 @@
   --rule: #e2e2e2;
   --pill-border: #dcdcdc;
   --pill-hover: #f4f7f5;
+  --logo-ink: #ffffff;
   color-scheme: light;
 }
 
@@ -17,9 +18,10 @@
     --fg: #f1f3f1;
     --muted: #c4c9c5;
     --accent: #4fd17f; /* 8.1:1 on --bg */
-    --rule: #353c37;
-    --pill-border: #414943;
+    --rule: #4a524c;
+    --pill-border: #5b655e;
     --pill-hover: #2a312c;
+    --logo-ink: #000000;
     color-scheme: dark;
   }
 }
@@ -28,9 +30,10 @@
   --fg: #f1f3f1;
   --muted: #c4c9c5;
   --accent: #4fd17f;
-  --rule: #353c37;
-  --pill-border: #414943;
+  --rule: #4a524c;
+  --pill-border: #5b655e;
   --pill-hover: #2a312c;
+  --logo-ink: #000000;
   color-scheme: dark;
 }
 
@@ -67,6 +70,7 @@ body {
 }
 
 .logo { display: inline-flex; color: var(--accent); border-radius: 50%; }
+.logo-m { stroke: var(--logo-ink); }
 
 .icon-btn {
   display: inline-flex;
@@ -161,8 +165,7 @@ hr {
   padding: 3rem 0 4rem;
 }
 
-.about-body p { margin: 0 0 1.25rem; text-wrap: pretty; }
-.about-body p:first-child { font-size: 1.25rem; }
+.about-body p { margin: 0 0 1.1rem; font-size: 1rem; line-height: 1.7; text-wrap: pretty; }
 .about-body p:last-child { margin-bottom: 0; }
 
 footer {
